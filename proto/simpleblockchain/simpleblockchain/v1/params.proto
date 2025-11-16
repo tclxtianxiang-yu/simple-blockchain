@@ -1,0 +1,13 @@
+syntax = "proto3";
+package simpleblockchain.simpleblockchain.v1;
+
+import "amino/amino.proto";
+import "gogoproto/gogo.proto";
+
+option go_package = "simple-blockchain/x/simpleblockchain/types";
+
+// Params defines the parameters for the module.
+message Params {
+  option (amino.name) = "simpleblockchain/x/simpleblockchain/Params";
+  option (gogoproto.equal) = true;
+}
